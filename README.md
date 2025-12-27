@@ -5,7 +5,7 @@ Developed a **Machine Learning solution** to support the **commercial property v
 ## **Problem**
 In Ireland, the valuation of every **non-residential (commercial) property** is carried out by the government to determine the **commercial rates** that businesses are required to pay. This process is managed by the **Valuation Office of Ireland (VOI)** and involves extensive **annual audits**, resulting in an official **Commercial Valuation** metric for each property.
 
-The current valuation process is **highly time- and effort-intensive**. It relies on multiple **domain-specific factors** such as **property location, size, category, and local economic conditions**, and often requires **physical inspections** by **subject-matter experts**. As a result, the workflow is **resource-heavy** and difficult to **scale efficiently**.
+The current valuation process is **highly time and effort-intensive**. It relies on multiple **domain-specific factors** such as **property location, size, category, and local economic conditions**, and often requires **physical inspections** by **subject-matter experts**. As a result, the workflow is **resource-heavy** and difficult to **scale efficiently**.
 
 This project proposes a **machine learning–based system** to estimate **commercial property valuations** using **structured property attributes** such as **floor area, property category, location information, and Net Annual Value (NAV)**. The objective is **not to replace human auditors or valuation experts**, but to **support them** by providing an **early-stage valuation estimate**. Such a system can help **identify potential outliers**, **prioritize inspections**, and make the overall auditing workflow more **efficient and data-driven**.  
 
